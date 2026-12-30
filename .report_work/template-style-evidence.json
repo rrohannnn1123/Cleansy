@@ -1,0 +1,170 @@
+{
+  "input": "C:\\Users\\Rohan\\Downloads\\CC Mini Project Report Format.docx",
+  "fonts_by_char_count": {
+    "Times New Roman": 4456
+  },
+  "direct_run_formatting_runs": 166,
+  "direct_paragraph_formatting_paragraphs": 268,
+  "heading_like_paragraphs_not_heading_style": [
+    {
+      "para_index": 22,
+      "text": "Department of Artificial Intelligence and Data Science Engineering",
+      "style": "Normal"
+    },
+    {
+      "para_index": 23,
+      "text": "Keystone School of Engineering,",
+      "style": "Normal"
+    },
+    {
+      "para_index": 26,
+      "text": "Certificate",
+      "style": "Normal"
+    },
+    {
+      "para_index": 40,
+      "text": "    Project Guide\t     Head of Department",
+      "style": "Normal"
+    },
+    {
+      "para_index": 71,
+      "text": "ABSTRACT",
+      "style": "Normal"
+    },
+    {
+      "para_index": 171,
+      "text": "Chapter 1",
+      "style": "Normal"
+    },
+    {
+      "para_index": 172,
+      "text": "Introduction",
+      "style": "Normal"
+    },
+    {
+      "para_index": 195,
+      "text": "Chapter 2",
+      "style": "Normal"
+    },
+    {
+      "para_index": 196,
+      "text": "Literature Review",
+      "style": "Normal"
+    },
+    {
+      "para_index": 214,
+      "text": "Chapter 3",
+      "style": "Normal"
+    },
+    {
+      "para_index": 215,
+      "text": "System Design, Methodology and Algorithms",
+      "style": "Normal"
+    },
+    {
+      "para_index": 230,
+      "text": "Chapter _",
+      "style": "Normal"
+    },
+    {
+      "para_index": 231,
+      "text": "Results and Discussion",
+      "style": "Normal"
+    },
+    {
+      "para_index": 247,
+      "text": "Chapter _",
+      "style": "Normal"
+    },
+    {
+      "para_index": 248,
+      "text": "Conclusion and Future Scope",
+      "style": "Normal"
+    },
+    {
+      "para_index": 267,
+      "text": "References",
+      "style": "Normal"
+    },
+    {
+      "para_index": 270,
+      "text": "Title",
+      "style": "Normal"
+    },
+    {
+      "para_index": 271,
+      "text": "Title",
+      "style": "Normal"
+    },
+    {
+      "para_index": 327,
+      "text": "Title",
+      "style": "Normal"
+    },
+    {
+      "para_index": 328,
+      "text": "Page No",
+      "style": "Normal"
+    }
+  ],
+  "examples": {
+    "direct_paragraph_formatting": [
+      {
+        "para_index": 1,
+        "text": "",
+        "style": "Normal"
+      },
+      {
+        "para_index": 2,
+        "text": "(Mini Project Title)",
+        "style": "Normal"
+      },
+      {
+        "para_index": 3,
+        "text": "",
+        "style": "Normal"
+      },
+      {
+        "para_index": 4,
+        "text": "Submitted in partial fulfillment of the requirements",
+        "style": "Normal"
+      },
+      {
+        "para_index": 5,
+        "text": "of the Mini-Project of Elective 1 (Cloud Computing) Laboratory for Third Year of",
+        "style": "Normal"
+      }
+    ],
+    "direct_run_formatting": [
+      {
+        "para_index": 2,
+        "run_text": "(Mini Project Title)",
+        "style": "Normal"
+      },
+      {
+        "para_index": 4,
+        "run_text": "Submitted in partial fulfillment of the requirements",
+        "style": "Normal"
+      },
+      {
+        "para_index": 5,
+        "run_text": "of the Mini-Project of ",
+        "style": "Normal"
+      },
+      {
+        "para_index": 5,
+        "run_text": "Elective 1 (Cloud Computing)",
+        "style": "Normal"
+      },
+      {
+        "para_index": 5,
+        "run_text": " ",
+        "style": "Normal"
+      }
+    ]
+  },
+  "notes": [
+    "Direct formatting is not always wrong, but it often causes inconsistent output when templates change.",
+    "Heading-like paragraphs not using Heading styles can break TOC and accessibility."
+  ]
+}

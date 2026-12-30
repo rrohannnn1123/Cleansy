@@ -1,0 +1,14 @@
+{
+  "output": "C:\\Cleansy\\Cleansy Mini Project Report.docx",
+  "sha256": "d141a51aa2b6162aeeb2c917bf16edc8b4cb253f2cce87e7c1f1186a66c9056c",
+  "paragraphs": 164,
+  "tables": 9,
+  "images": 3,
+  "approx_word_count": 3498,
+  "changed_reference_parts": [
+    "word/document.xml",
+    "docProps/core.xml"
+  ],
+  "new_parts": [],
+  "reference_hash_after": "0b61884bbfbafdc53c782f86a7f99ab7d0a396674f50a3ef9a18c606583df062"
+}
